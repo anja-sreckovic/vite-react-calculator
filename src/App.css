@@ -1,0 +1,87 @@
+.app-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+.calculator-card {
+  background: #fffffff2;
+  padding: 2rem;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 320px;
+}
+
+h2 {
+  color: #2d3748;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 12px;
+  border: 2px solid #edf2f7;
+  border-radius: 10px;
+  font-size: 1rem;
+}
+
+.operator-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+button {
+  aspect-ratio: 1;
+  border: none;
+  border-radius: 10px;
+  background: #f7fafc;
+  color: #4a5568;
+  font-size: 1.25rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+button:hover {
+  background: #646cff;;
+  color: #ffffff;
+}
+
+.result-display {
+  margin-top: 20px;
+  padding: 15px;
+  background: #e0e1e1;
+  border-radius: 12px;
+  text-align: left;
+  opacity: 0.5;
+}
+
+.result-display.visible {
+  opacity: 1;
+  border-left: 4px solid #646cff;;
+}
+
+.result-display p {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #718096;
+  letter-spacing: 1px;
+}
+
+.result-display .value {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1a202c;
+}
